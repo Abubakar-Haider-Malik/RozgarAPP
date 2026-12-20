@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "165836798588",
+    "project_id": "rozgar-59a1d",
+    "storage_bucket": "rozgar-59a1d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:165836798588:android:5d539e1207a50e9db9e7f9",
+        "android_client_info": {
+          "package_name": "com.example.service_hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5MDYCUUcRva3i3jm_c7obRqrO3cTY_lw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
